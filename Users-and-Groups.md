@@ -1,0 +1,2 @@
+# Users and Groups
+Managing **Users and Groups** in ServiceNow is a foundational task to ensure proper access control and permissions within your instance. This guide walks you through creating users, groups, and assigning roles.
